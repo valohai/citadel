@@ -59,3 +59,29 @@ DJANGO_SETTINGS_MODULE = "citadel.settings"
 norecursedirs = ["bower_components", "node_modules", ".git"]
 env = ["PYTEST = true"]
 markers = ["slow: marks tests as slow (deselect with '-m \"not slow\"')"]
+
+[tool.coverage.run]
+branch = true
+omit = [
+    "*management/commands*",
+    "*migrations*",
+    "*site-packages*",
+    "*venv*",
+    "*virtualenv*",
+    "manage.py",
+    "citadel/settings.py",
+    "citadel/wsgi.py",
+]
+
+[tool.coverage.report]
+exclude_lines = [
+    "pragma: no cover",
+    "def __repr__",
+    "if self.debug:",
+    "if settings.DEBUG",
+    "raise AssertionError",
+    "raise NotImplementedError",
+    "if 0:",
+    "if __name__ == .__main__.:",
+    "if TYPE_CHECKING:",
+]
