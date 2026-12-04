@@ -1,7 +1,7 @@
 FROM python:3.12 as deps
 ADD pyproject.toml .
 RUN pip wheel . -w /deps
-FROM node:20 as frontend
+FROM node:24 as frontend
 WORKDIR /frontend
 ADD package.json .
 ADD package-lock.json .
