@@ -32,10 +32,13 @@ packages = ["citadel"]
 
 [tool.ruff]
 target-version = "py311"
+line-length = 119
+
+[tool.ruff.lint]
 ignore = [
     "E501",
+    "RUF012",
 ]
-line-length = 119
 extend-select = [
     "C9",
     "COM",
@@ -47,7 +50,7 @@ extend-select = [
     "W",
 ]
 
-[tool.ruff.mccabe]
+[tool.ruff.lint.mccabe]
 max-complexity = 8
 
 [tool.pytest.ini_options]
