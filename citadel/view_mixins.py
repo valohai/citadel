@@ -18,7 +18,7 @@ class PKOrSlugDetailView(DetailView):
 
         try:
             return queryset.get(pk=lookup_value)
-        except (queryset.model.DoesNotExist, ValidationError, ValueError):
+        except queryset.model.DoesNotExist, ValidationError, ValueError:
             try:
                 return queryset.get(**{self.slug_field: lookup_value})
             except queryset.model.DoesNotExist:

@@ -1,5 +1,10 @@
+**/*.py[co]
+**/__pycache__
+/*data
+/.*
+Dockerfile
 cifront/static/editor
 code-in-the-dim/node_modules
-data
+htmlcov
 node_modules
 var

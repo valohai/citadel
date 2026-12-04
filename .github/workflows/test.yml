@@ -15,7 +15,7 @@ jobs:
           cache: npm
       - uses: astral-sh/setup-uv@v10.4.2
         with:
-          python-version: 3.11
+          python-version: 3.14
       - run: npm ci
         working-directory: code-in-the-dim
       - run: npm ci && npm run build
