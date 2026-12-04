@@ -8,8 +8,8 @@
     "build": "vite build"
   },
   "devDependencies": {
-    "prettier": "^3.1.1",
-    "vite": "^5.0.11"
+    "prettier": "^3.10.2",
+    "vite": "^8.4.1"
   },
   "prettier": {
     "trailingComma": "all"

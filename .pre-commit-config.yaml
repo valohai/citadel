@@ -8,9 +8,7 @@ repos:
         args:
           - --fix
       - id: ruff-format
-        args:
-          - --quiet
-  - repo: https://github.com/pre-commit/mirrors-prettier
-    rev: v3.1.0
+  - repo: https://github.com/rbubley/mirrors-prettier
+    rev: 82ec50716e4107c0131e9d07e4c115d8973d6892 # frozen: v3.10.2
     hooks:
       - id: prettier
